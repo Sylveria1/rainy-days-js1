@@ -32,6 +32,20 @@ Product data is provided by the Noroff Rainy Days API:
 
 `https://v2.api.noroff.dev/rainy-days`
 
+## Project Links
+
+- [Live Website](https://sylveria1.github.io/rainy-days-js1/)
+- [GitHub Repository](https://github.com/Sylveria1/rainy-days-js1)
+
+## Running Locally
+
+Clone repository and open the project in VS CODE. Open index.html using live server
+
+## Improvements
+
+- Fixed missing product ID error handling and the infinite loading state
+- Implented checkout form validation with HTML and Javascript to prevent invalid submissions
+
 ## Author
 
 Trym Ferdinand Arneberg

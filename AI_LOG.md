@@ -19,3 +19,8 @@ AI was used for:
 ## Notes
 
 AI was used as a learning and support tool. The project was tested and adjusted during development to make sure the functionality worked as intended.
+
+## 20 December 2026
+
+- Got help with debugging missing product ID error handling
+- Got help with understanding native HTML form validation and JavaScript submit events
