@@ -10,7 +10,7 @@ let cart = [];
 //! ======================================================
 const cartItemsContainer = document.querySelector("#cart-items");
 const cartTotal = document.querySelector("#cart-total");
-const errorMessage = document.querySelector("#error-message");
+const checkoutForm = document.querySelector("#checkout-form");
 const completePurchaseButton = document.querySelector("#complete-purchase");
 
 //! ======================================================
@@ -99,8 +99,13 @@ function removeFromCart(productId) {
 //!                      EVENT LISTENERS
 //! ======================================================
 
-completePurchaseButton.addEventListener("click", () => {
+checkoutForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  if (cart.length === 0) return;
+
   localStorage.removeItem("cart");
+  window.location.href = "confirmation/";
 });
 
 //! ======================================================

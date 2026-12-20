@@ -56,19 +56,31 @@
           <h1>Checkout</h1>
 
           <div class="checkout-container">
-            <div class="checkout-form">
+            <form class="checkout-form" id="checkout-form">
               <h2>User Information</h2>
 
-              <input type="text" placeholder="Full Name" />
-              <input type="email" placeholder="Email" />
-              <input type="text" placeholder="Address" />
-              <input type="text" placeholder="City" />
+              <input type="text" placeholder="Full Name" required />
+              <input type="email" placeholder="Email" required />
+              <input type="text" placeholder="Address" required />
+              <input type="text" placeholder="City" required />
 
               <h2>Payment Details</h2>
 
-              <input type="text" placeholder="Card Number" />
-              <input type="text" placeholder="CVC..." />
-            </div>
+              <input
+                type="text"
+                placeholder="Card Number"
+                inputmode="numeric"
+                pattern="[0-9]{13,19}"
+                required
+              />
+              <input
+                type="text"
+                placeholder="CVC"
+                inputmode="numeric"
+                pattern="[0-9]{3,4}"
+                required
+              />
+            </form>
 
             <div class="checkout-summary-wrapper">
               <h2 class="order-title">Order</h2>
@@ -77,9 +89,14 @@
 
               <p id="cart-total" class="subtotal"></p>
 
-              <a href="confirmation/" class="btn" id="complete-purchase">
+              <button
+                type="submit"
+                form="checkout-form"
+                class="btn"
+                id="complete-purchase"
+              >
                 Complete Purchase
-              </a>
+              </button>
             </div>
           </div>
         </section>
